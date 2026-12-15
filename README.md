@@ -10,11 +10,11 @@
 </div>
 
 <p align="center">
-  Data Analytics • Software Development • Systems Analysis and Development student at UNIFOR
+  Backend Developer (Java • Spring Boot) • Systems Analysis and Development student at UNIFOR • Data Analytics enthusiast
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,git,github,vscode,idea,python" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,git,github,idea,vscode,python" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter Notebook" />
   <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" height="48" alt="Power BI" />
 </p>
@@ -23,31 +23,19 @@
 
 ## 💫 About Me
 
-I'm a Systems Analysis and Development student at the University of Fortaleza (UNIFOR), interested in both **Data Analytics and Software Development**.
+I'm a Systems Analysis and Development student at the University of Fortaleza (UNIFOR), focused on **backend development with Java and Spring Boot**.
 
-Currently expanding my knowledge in data analysis, working with Python notebooks, SQL, relational databases and Power BI to explore, manipulate, analyze and visualize data.
+I build REST APIs and applications with database integration, business logic, authentication and structured, layered architectures.
 
-I also have a background in backend development with Java and Spring Boot, building REST APIs and applications with database integration, business logic and structured architectures.
+Alongside backend work, I study **Data Analytics** with Python notebooks, SQL, relational databases and Power BI, which helps me think about data from both the application side and the analysis side.
 
-I'm constantly learning, developing practical projects and looking for opportunities to grow in technology, particularly in **Data Analytics, Business Intelligence and Software Development**.
+I'm constantly learning, developing practical projects and looking for an internship or junior opportunity in **Backend Development**.
 
 ---
 
 ## 🗂️ Featured Projects
 
-### 📊 Data Analytics
-
-#### [Amazon Dataset Analysis](https://github.com/caiofeitosaa/amazon_dataset_project)
-Exploratory data analysis project using Amazon product data to investigate category demand, pricing strategies, discounts and customer reviews.
-
-Key questions:
-
-Which product categories and subcategories concentrate the highest estimated demand?
-Are higher discounts associated with more customer reviews and better product ratings?
-
-Stack: Python, Pandas, Jupyter Notebook, SQL, PostgreSQL, Power BI
-
-### 💻 Software Development
+### ⚙️ Backend Development
 
 #### [IT Service Desk API](https://github.com/caiofeitosaa/it_service_desk_api)
 
@@ -60,6 +48,8 @@ REST API to manage IT support tickets, featuring token-based authentication, rol
 REST API to manage users, meeting rooms and reservations, with conflict validation that prevents overlapping bookings.
 
 **Stack:** Java, Spring Boot, Spring Data JPA, MySQL, Bean Validation, Maven, Postman
+
+### 🖥️ Desktop Applications (Java)
 
 #### [Pharmacy Medication Management](https://github.com/caiofeitosaa/pharmacy_medication_management_CRUD)
 
@@ -79,30 +69,49 @@ Desktop calculator built with JavaFX and Scene Builder.
 
 **Stack:** Java, JavaFX, Scene Builder
 
+### 📊 Data Analytics
+
+#### [Amazon Dataset Analysis](https://github.com/caiofeitosaa/amazon_dataset_project)
+
+Exploratory data analysis project using Amazon product data to investigate category demand, pricing strategies, discounts and customer reviews.
+
+**Key questions:**
+
+- Which product categories and subcategories concentrate the highest estimated demand?
+- Are higher discounts associated with more customer reviews and better product ratings?
+
+**Stack:** Python, Pandas, Jupyter Notebook, SQL, PostgreSQL, Power BI
+
 ---
 
 ## 💻 Technologies & Tools
 
-**Data Analytics:** Python • Jupyter Notebook • Power BI • SQL
+**Backend Development:** Java • Spring Boot • Spring Web • Spring Data JPA/Hibernate • Spring Security • JWT • REST APIs
 
-**Databases:** PostgreSQL • MySQL • JDBC
-
-**Backend Development:** Java • Spring Boot • Spring Web • Spring Data JPA/Hibernate • Spring Security • REST APIs
+**Databases:** MySQL • PostgreSQL • JDBC • SQL
 
 **Desktop Development:** JavaFX • Swing • Scene Builder
 
+**Data Analytics:** Python • Pandas • Jupyter Notebook • Power BI
+
 **Tools:** Git • GitHub • Maven • Postman • IntelliJ IDEA • VS Code
 
-**Concepts:** Data Analysis • Data Visualization • Object-Oriented Programming • MVC • Layered Architecture • Relational Databases
+**Concepts:** Object-Oriented Programming • Layered Architecture • MVC • Relational Databases • Data Analysis • Data Visualization
+
+---
+
+## 📚 Currently Studying
+
+- Deepening my Java and Spring Boot knowledge (Spring Security, JPA, API design and architecture)
+- Data analysis with Python, SQL and Power BI, applied to practical projects
 
 ---
 
 ## 🎯 Current Goals
 
-- Develop practical projects in Data Analytics using Python, SQL and Power BI.
-- Improve my skills in data manipulation, analysis and visualization.
-- Continue building software projects and improving my Java backend development skills.
-- Gain professional experience and grow as a technology professional.
+- Build more backend projects with Java and Spring Boot, focusing on clean architecture, security and database design.
+- Land an internship or junior position in backend development.
+- Keep developing practical Data Analytics projects with Python, SQL and Power BI as a complementary skill set.
 
 ---
 
